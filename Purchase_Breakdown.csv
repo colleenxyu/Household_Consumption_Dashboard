@@ -129,7 +129,7 @@ October,Chicken Thigh,Poultry,255,1.01kg,257.55
 October,Kasim,Pork,422,1.526kg,643.97
 October,Chicken Thigh,Poultry,255,1.076 kg,274.38
 October,Chicken Breast,Poultry,113.73,0.446kg,113.73
-October,Egg,Dairy,385.00,1 tray,385.00 
+October,Eggs,Dairy,385.00,1 tray,385.00 
 November,Firm Tofu,Vegetable,90.00,1pc,90.00
 November,Broccoli,Vegetable,124.00,0.276kg,124.00
 November,Broccoli,Vegetable,154.38,0.343kg,154.38
@@ -150,7 +150,7 @@ December-01,Pacific Bay Tuna Belly,Seafood,461.00,1 kg pack,461.00
 December-01,Anchor Butter,Grocery,196.00,2 bars,588.00
 December-01,Cream Dory,Seafood,219.00,2 packs (promo),219.00
 December-01,Canadian Ham,Pork,564.00,0.445kg pack,250.98
-December-01,Emborg Mozzarella Cheese,Dairy,554.00,500g pack,554.00
+December-01,Emborg Mozzarella Cheese 500g,Dairy,554.00,1 pack,554.00
 December-01,Chicken Breast,Poultry,348.00,1.215 kg,422.82
 December-01,Chicken Leg Quarter,Poultry,325.00,1.280 kg,416.00
 December-01,Lechon Kawali,Pork,528.00,1.285 kg,678.48
@@ -158,8 +158,8 @@ December-01,Liempo,Pork,Liempo,1.615 kg,872.10
 December-01,Fuwa Bread,Bread,90.00,1 pack,90.00
 December-01,Skippy Chunky Peanut Butter,Grocery,498.00,1 jar,498.00
 December-01,Skippy Creamy Peanut Butter,Grocery,477.00,1 jar,477.00
-December-01,Frozen Wraps,Grocery,Frozen Wraps,1 pack,144.00
-December-01,Frozen Wraps,Grocery,Frozen Wraps,1 pack,144.00
+December-01,Frozen Wraps,Grocery,144.00,1 pack,144.00
+December-01,Frozen Wraps,Grocery,144.00,1 pack,144.00
 December-01,Arla Milk 1L,Dairy,96.00,5 liters,480.00
 December-01,Arla Gouda Slices,Dairy,192.00,1 pack,192.00
 December-01,Arla Gouda Slices,Dairy,192.00,1 pack,192.00
