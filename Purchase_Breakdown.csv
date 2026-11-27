@@ -130,22 +130,22 @@ October,Kasim,Pork,422,1.526kg,643.97
 October,Chicken Thigh,Poultry,255,1.076 kg,274.38
 October,Chicken Breast,Poultry,113.73,0.446kg,113.73
 October,Egg,Dairy,385.00,1 tray,385.00 
-November,Vegetable,Firm Tofu,90.00,1pc,90.00
-November,Vegetable,Broccoli,124.00,0.276kg,124.00
-November,Vegetable,Broccoli,154.38,0.343kg,154.38
-November,Vegetable,Polonchay,139.40,0.156kg,139.40
-November,Vegetable,Kangkong,66.47,0.334kg,66.47
-November,Seafood,Cream Dory,299.00,2 packs,299.00
-November,Seafood,Seabass,383.13,0.774kg,383.13
-November,Seafood,Tuna Belly,344.52,0.696 kg,344.52
-November,Grocery,Molo Wrapper,35.00,3 pc,105.00
-November,Grocery,Vanilla Extract,55.00,1 bottle,55.00
-November,Pork,Ground Pork,448.00,1.004kg,449.79
-November,Poultry,Chicken Breast,255.00,1.048kg,267.24
-November,Poultry,Chicken Thigh,255.00,1.106kg,282.03
-November,Pork,Pigue,453.00,2.172kg,983.92
-November,Grocery,Wax Paper,88.95,1 pack,88.95
-November,Grocery,Baking Paper,76.00,1 pack,76.00
+November,Firm Tofu,Vegetable,90.00,1pc,90.00
+November,Broccoli,Vegetable,124.00,0.276kg,124.00
+November,Broccoli,Vegetable,154.38,0.343kg,154.38
+November,Polonchay,Vegetable,139.40,0.156kg,139.40
+November,Kangkong,Vegetable,66.47,0.334kg,66.47
+November,Cream Dory,Seafood,299.00,2 packs,299.00
+November,Seabass,Seafood,383.13,0.774kg,383.13
+November,Tuna Belly,Seafood,344.52,0.696 kg,344.52
+November,Molo Wrapper,Grocery,35.00,3 pc,105.00
+November,Vanilla Extract,Grocery,55.00,1 bottle,55.00
+November,Ground Pork,Pork,448.00,1.004kg,449.79
+November,Chicken Breast,Poultry,255.00,1.048kg,267.24
+November,Chicken Thigh,Poultry,255.00,1.106kg,282.03
+November,Pigue,Pork,453.00,2.172kg,983.92
+November,Wax Paper,Grocery,88.95,1 pack,88.95
+November,Baking Paper,Grocery,76.00,1 pack,76.00
 December-01,Seafood,Pacific Bay Tuna Belly,461.00,1 kg pack,461.00
 December-01,Grocery,Anchor Butter,196.00,2 bars,588.00
 December-01,Seafood,Cream Dory,219.00,2 packs (promo),219.00
